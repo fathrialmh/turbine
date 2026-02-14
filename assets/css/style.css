@@ -1,0 +1,121 @@
+body {
+    background: #f5f7fb;
+}
+
+.app-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background: #0f172a;
+    color: #fff;
+    padding: 1rem;
+}
+
+.sidebar-brand {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: .25rem;
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+    background: #1e293b;
+    color: #fff;
+}
+
+.main-content {
+    flex: 1;
+    padding: 1rem 1.5rem;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+/* ─── Dashboard Cards ─── */
+.dash-card {
+    display: flex;
+    align-items: center;
+    gap: .875rem;
+    padding: 1.125rem 1rem;
+    border-radius: 12px;
+    color: #fff;
+    transition: transform .2s ease, box-shadow .2s ease;
+    height: 100%;
+}
+.dash-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,.12);
+}
+.dash-card-icon {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(255,255,255,.2);
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+.dash-card-body {
+    display: flex;
+    flex-direction: column;
+}
+.dash-card-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+.dash-card-label {
+    font-size: .78rem;
+    opacity: .85;
+    margin-top: 2px;
+}
+
+/* Card color variants */
+.dash-card-primary  { background: linear-gradient(135deg, #3b82f6, #2563eb); }
+.dash-card-danger   { background: linear-gradient(135deg, #ef4444, #dc2626); }
+.dash-card-warning  { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.dash-card-success  { background: linear-gradient(135deg, #10b981, #059669); }
+.dash-card-cyan     { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.dash-card-purple   { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
+
+/* ─── Chart cards ─── */
+.card-header.bg-white {
+    padding-top: 1rem;
+}
+.card-header h6 {
+    font-size: .9rem;
+}
+
+/* ─── Low stock list ─── */
+.list-group-item .fw-medium {
+    font-size: .875rem;
+}
+.list-group-item small {
+    font-size: .75rem;
+}
+
+/* ─── Table improvements ─── */
+.table-hover tbody tr {
+    transition: background-color .15s ease;
+}
+
+/* ─── Canvas containers ─── */
+#chartTrend   { min-height: 260px; }
+#chartStatus  { min-height: 220px; }
+#chartRevenue { min-height: 240px; }
+#chartTopBarang { min-height: 240px; }
